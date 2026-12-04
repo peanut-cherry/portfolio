@@ -1,5 +1,7 @@
 # SSAFY SIGNAL
 
+[HTML 데모 열기](https://peanut-cherry.github.io/portfolio/ssafy-signal.html)
+
 SSAFY 구미캠퍼스의 반 간 교류를 위해 제작한 온라인 행사 서비스입니다. 참가자가 익명으로 교류를 시작하고, 캐릭터와 도트 그래픽으로 구성한 행성을 탐험하도록 설계했습니다.
 
 ## 맡은 일

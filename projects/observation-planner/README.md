@@ -1,5 +1,7 @@
 # 생태로운 | 생물 관찰 일정 플래너
 
+[HTML 데모 열기](https://peanut-cherry.github.io/portfolio/observation-planner.html)
+
 과거 생물 관찰 기록과 방문일의 날씨를 함께 살펴보고, 관찰 후보와 방문 일정을 정할 수 있는 서비스입니다.
 
 ## 구현한 기능

@@ -1,5 +1,7 @@
 # Medicine Search | 의약품 정보 RAG
 
+[HTML 데모 열기](https://peanut-cherry.github.io/portfolio/medicine-rag.html)
+
 식품의약품안전처 자료에서 의약품 정보를 찾고, 답변에 근거가 된 원문을 함께 보여주는 SSAFY AI 코어 프로젝트입니다. 제품명이 비슷하거나 여러 자료가 같은 제품을 다룰 때 품목코드를 기준으로 정보를 연결했습니다.
 
 ## 구현
