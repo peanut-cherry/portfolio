@@ -1,7 +1,5 @@
 # 의료 이용 기록 탐색기
 
-[HTML 데모 열기](https://peanut-cherry.github.io/portfolio/healthcare-record-explorer.html)
-
 진료 기록에서 진단명별 평균 치료비와 입원 일수에 따른 치료비 분포를 비교하는 팀 프로젝트입니다.
 
 ## 주요 기능

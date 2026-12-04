@@ -2,8 +2,6 @@
 
 AI, 데이터 시각화, 웹 서비스 프로젝트를 정리했습니다. 프로젝트별 페이지에서 해결한 문제와 구현한 기능을 확인할 수 있습니다.
 
-[HTML 데모 모아보기](https://peanut-cherry.github.io/portfolio/)
-
 | 프로젝트 | 내용 |
 | --- | --- |
 | [Medicine Search](projects/medicine-rag/) | 식약처 자료를 기반으로 답변과 출처를 제시하는 의약품 정보 RAG |
