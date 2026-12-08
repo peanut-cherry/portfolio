@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="공개 의약품 출처 검색과 AI 답변 화면 예시"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; form-action 'none'; base-uri 'none'"><title>Medicine Search</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body>
+<header><div class="wrap top"><a class="brand" href="./"><span aria-hidden="true">✚</span> Medicine Search</a><a href="https://github.com/peanut-cherry/portfolio/tree/master/projects/medicine-rag">프로젝트 소개</a></div></header>
+<main class="wrap">
+<section class="hero"><p class="kicker">공개 포트폴리오</p><h1>의약품 정보와<br>공식 출처를 한곳에서.</h1><p>제품명, 성분명, 품목기준코드로 공개 목록을 검색하고 식약처 원문을 확인해 보세요.</p></section>
+<section class="lookup" aria-labelledby="lookup-title"><h2 id="lookup-title">공개 의약품 검색</h2><p>공개판에 포함한 4개 품목을 검색할 수 있어요.</p><form id="lookup"><label for="query">제품명, 성분명 또는 품목기준코드</label><div class="controls"><input id="query" type="search" placeholder="예: 타이레놀" autocomplete="off"><button>검색</button></div></form><p id="count" role="status"></p><ul id="results"></ul><a href="https://nedrug.mfds.go.kr/searchDrug">전체 품목은 식약처에서 검색</a></section>
+<section class="examples" aria-labelledby="example-title"><h2 id="example-title">AI 답변 예시</h2><p>개발 당시 화면 캡처입니다. 공개판에서는 AI 답변을 생성하지 않으며, 복용 판단은 최신 공식 안내와 의사·약사 상담을 기준으로 해 주세요.</p>
+<div class="gallery">
+<figure><a href="example-cetirizine.webp"><img src="example-cetirizine.webp" alt="지르텍정 질문에 대한 답변과 인용 번호가 표시된 개발 당시 화면"></a><figcaption>지르텍정 · 답변과 인용 번호</figcaption></figure>
+<figure><a href="example-acetaminophen.webp"><img src="example-acetaminophen.webp" alt="타이레놀 관련 질문과 인용 번호가 표시된 개발 당시 화면"></a><figcaption>타이레놀 · 질문과 답변</figcaption></figure>
+<figure><a href="example-source.webp"><img src="example-source.webp" alt="AI 답변에 사용한 식약처 문서와 원문 버튼이 표시된 개발 당시 화면"></a><figcaption>근거 문서 · 식약처 원문 링크</figcaption></figure>
+</div></section>
+</main><footer class="wrap">최나현 · Medicine Search</footer></body></html>
